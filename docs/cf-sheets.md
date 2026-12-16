@@ -9,7 +9,7 @@ AEM Publish：GraphQL 永続クエリ（公開・認証なし）
    ↓  GitHub Actions「CF sheets」（10分ごと／手動／即時トリガー）
 tools/cf-sheets/build.mjs が data/cf/<name>.json を生成してコミット
    ↓  EDS のコード同期
-https://<branch>--edsue5--edshol.aem.page/data/cf/<name>.json（同じドメイン・CDN キャッシュ）
+https://<branch>--edsue3--edshol.aem.page/data/cf/<name>.json（同じドメイン・CDN キャッシュ）
    ↓
 ブロックが読み込んで表示
 ```

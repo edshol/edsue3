@@ -9,7 +9,7 @@
 | 出発地 | ページのパス（国）から自動で決まる | 入力しない |
 | 価格 | 運賃 API から自動取得 | 入力しない |
 
-## 1. CF モデル「MH Low Fare Destination」（AEM：p236456-e2388687）
+## 1. CF モデル「MH Low Fare Destination」（AEM：p166002-e2429230）
 
 場所：`/conf/global/settings/dam/cfm/models/mh-low-fare-destination`（既存の MH モデルと同じ global 設定）
 
@@ -49,7 +49,7 @@ CF の置き場所：`/content/dam/hol/lowfare-destinations/`（サンプル10�
 
 | 項目 | 内容 |
 |---|---|
-| 呼ぶ URL（既定） | `https://publish-p236456-e2388687.adobeaemcloud.com/graphql/execute.json/global/lowfare-fares;origin=KUL` |
+| 呼ぶ URL（既定） | `https://publish-p166002-e2429230.adobeaemcloud.com/graphql/execute.json/global/lowfare-fares;origin=KUL` |
 | 返す形式 | `{ data: { mhFareList: { items: [{ origin, destination, price, currency }] } } }` |
 | リクエスト数 | 1ページにつき1回（出発地の運賃一覧をまとめて取得） |
 | キャッシュ | ブラウザ10秒、CDN 10秒（`stale-while-revalidate` は1秒。永続クエリ側の設定）。ブロック側の保持は10秒（メタデータ `low-fare-cache-seconds` で変更でき、`0` で保持しない） |

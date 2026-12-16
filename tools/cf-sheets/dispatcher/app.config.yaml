@@ -12,7 +12,7 @@ application:
             runtime: nodejs:20
             inputs:
               GITHUB_TOKEN: $GITHUB_TOKEN
-              GITHUB_REPO: edshol/edsue5
+              GITHUB_REPO: edshol/edsue3
               # DAM path prefix -> sheet name (must match tools/cf-sheets/config.json)
               SHEET_ROUTES: '{"/content/dam/hol/lowfare-destinations/":"lowfare-destinations"}'
             limits:

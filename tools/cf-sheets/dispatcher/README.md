@@ -14,7 +14,7 @@ CF を publish
 
 ### 1. GitHub のトークン
 - GitHub → Settings → Developer settings → **Fine-grained token**
-- Repository access：`edshol/edsue5` のみ
+- Repository access：`edshol/edsue3` のみ
 - Permissions：**Contents: Read and write**（repository_dispatch に必要）
 - このフォルダに `.env` を作る（Git には入れません）
   ```
@@ -31,7 +31,7 @@ aio app deploy
 
 ### 3. AEM のイベントをアクションにつなぐ（Adobe Developer Console）
 1. 同じプロジェクト／ワークスペース → **Add service → Event**
-2. **AEM Sites Events** を選び、環境 `p236456-e2388687`（author）を選ぶ
+2. **AEM Sites Events** を選び、環境 `p166002-e2429230`（author）を選ぶ
 3. イベント：**Content Fragment Published**（必要なら Unpublished / Deleted も）
 4. 受け取り方：**Runtime action** → `cf-sheets/dispatch`
 5. 保存

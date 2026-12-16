@@ -19,12 +19,12 @@ const routes = { '/content/dam/hol/lowfare-destinations/': 'lowfare-destinations
     calls.push({ url, body: JSON.parse(init.body), auth: init.headers.Authorization });
     return { status: 204 };
   };
-  const inputs = { GITHUB_TOKEN: 't', GITHUB_REPO: 'edshol/edsue5', SHEET_ROUTES: JSON.stringify(routes) };
+  const inputs = { GITHUB_TOKEN: 't', GITHUB_REPO: 'edshol/edsue3', SHEET_ROUTES: JSON.stringify(routes) };
 
   const r1 = await main({ ...sample, ...inputs });
   assert.strictEqual(r1.statusCode, 200);
   assert.strictEqual(calls.length, 1);
-  assert.strictEqual(calls[0].url, 'https://api.github.com/repos/edshol/edsue5/dispatches');
+  assert.strictEqual(calls[0].url, 'https://api.github.com/repos/edshol/edsue3/dispatches');
   assert.deepStrictEqual(calls[0].body, { event_type: 'cf-published', client_payload: { sheet: 'lowfare-destinations' } });
 
   // Unrelated CF -> no dispatch

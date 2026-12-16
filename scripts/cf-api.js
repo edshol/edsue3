@@ -8,7 +8,7 @@
  */
 import { getMetadata } from './aem.js';
 
-export const PUBLISH_ORIGIN = 'https://publish-p236456-e2388687.adobeaemcloud.com';
+export const PUBLISH_ORIGIN = 'https://publish-p166002-e2429230.adobeaemcloud.com';
 
 export const isAuthor = () => window.location.hostname.startsWith('author-');
 

@@ -24,7 +24,7 @@ const CF_SHEET = '/data/cf/lowfare-destinations.json';
  * Switch to the real external API by setting the metadata "low-fare-api" (e.g. one row in the
  * bulk metadata sheet for /**) to a URL template with {origin} and optionally {destination}.
  */
-const PUBLISH_ORIGIN = 'https://publish-p236456-e2388687.adobeaemcloud.com';
+const PUBLISH_ORIGIN = 'https://publish-p166002-e2429230.adobeaemcloud.com';
 const DEFAULT_FARE_API = '/graphql/execute.json/global/lowfare-fares;origin={origin}';
 const MAX_DESTINATIONS = 15;
 const DEFAULT_FARE_CACHE_SECONDS = 10; // fares change often; metadata "low-fare-cache-seconds"
